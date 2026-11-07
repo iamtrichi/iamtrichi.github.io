@@ -78,8 +78,11 @@ Welcome! I am an independent mobile developer crafting reliable, functional, and
 ### 🧮 FlexiCalc
 > **Smart Unit Converter & Calculator — real-time math plus instant converted equivalents, fully offline.**
 
+<a href="https://play.google.com/store/apps/details?id=com.trichi.flexicalc" target="_blank">
+  <img src="https://img.shields.io/badge/Google_Play-Get_it_on_Google_Play-01875f?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+</a>
+
 * **Category:** Tools
-* **Status:** 🔜 Coming soon to Google Play
 * **Key Features:**
   * ➕ Hybrid calculator pad with live expression evaluation (+ − × ÷ % ^, parentheses)
   * 🔄 7 unit categories: Length, Weight, Temperature, Area, Volume, Speed, Currency
