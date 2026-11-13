@@ -93,6 +93,21 @@ Welcome! I am an independent mobile developer crafting reliable, functional, and
 
 ---
 
+### 🎮 GTA Cheats Guide
+> **Offline cheat-code companion for nine Grand Theft Auto titles.**
+
+* **Category:** Reference / Games
+* **Status:** 🔜 Coming soon to Google Play
+* **Key Features:**
+  * 🎮 Cheat codes for nine GTA titles, organized by category.
+  * 🕹️ PC, PlayStation, Xbox, and mobile platform codes.
+  * 🌍 18 languages with RTL support for Arabic and Persian.
+  * 🔍 Search across games, categories, and platforms.
+  * 📴 100% offline functionality — the guide stays on your device.
+* **Privacy Policy:** [Privacy Policy](https://iamtrichi.github.io/PP/gta-cheats-guide/privacy-policy.html)
+
+---
+
 ## 📬 Support & Feedback
 
 If you enjoy using my apps, have questions, or would like to report an issue:
