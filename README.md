@@ -108,6 +108,23 @@ Welcome! I am an independent mobile developer crafting reliable, functional, and
 
 ---
 
+### My Filters Tracker
+> **Offline filter replacement tracker for AC, water, car, air-purifier, and appliance filters.**
+
+* **Category:** House & Home
+* **Status:** Coming soon to Google Play
+* **Package:** `com.trichi.myfilterstracker`
+* **Key Features:**
+  * Track time-based and usage-based filter lifespans.
+  * See filter health at a glance with due-soon and overdue schedules.
+  * Set local reminders for upcoming replacements.
+  * Add photos, notes, costs, and replacement history.
+  * 5 languages with right-to-left support.
+  * 100% offline functionality — your data stays on your device.
+* **Privacy Policy:** [Privacy Policy](https://iamtrichi.github.io/PP/my-filters-tracker/privacy-policy.html)
+
+---
+
 ## 📬 Support & Feedback
 
 If you enjoy using my apps, have questions, or would like to report an issue:
