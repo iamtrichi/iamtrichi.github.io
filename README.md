@@ -133,6 +133,26 @@ Welcome! I am an independent mobile developer crafting reliable, functional, and
 
 ---
 
+### 🎨 MediaNav Skin Studio
+> **Build and export MediaNav ULC40 skins on Windows and Android.**
+
+<a href="https://play.google.com/store/apps/details?id=com.medianav.skinstudio" target="_blank">
+  <img src="https://img.shields.io/badge/Google_Play-Get_it_on_Google_Play-01875f?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+</a>
+
+* **Category:** Tools / Personalization
+* **Status:** 🔜 Coming soon to Google Play
+* **Package:** `com.medianav.skinstudio`
+* **Key Features:**
+  * 🎨 Build MediaNav 9.1.x / ULC40 skins with a live device mockup preview.
+  * 🖼️ Replace home icons, backgrounds, buttons, and radio/media assets.
+  * 📦 Import legacy WinCE skins and migrate them into the 1.0.15.x layout.
+  * 🗂️ Start from bundled templates or the built-in base, then export a ready-to-install skin.
+  * 🌍 11 languages with right-to-left support.
+  * 💻 Available on Windows (desktop) and Android.
+
+---
+
 ## 📬 Support & Feedback
 
 If you enjoy using my apps, have questions, or would like to report an issue:
